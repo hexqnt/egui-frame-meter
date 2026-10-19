@@ -1,0 +1,36 @@
+[package]
+name = "egui-frame-meter"
+version = "0.1.0"
+edition = "2024"
+authors = ["hexqnt <hexqntlab@gmail.com>"]
+description = "A compact frame-time graph widget for egui"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+repository = "https://github.com/hexqnt/egui-frame-meter"
+keywords = ["egui", "frame-time", "performance", "widget"]
+categories = ["gui", "visualization"]
+include = [
+    "src/**",
+    "Cargo.toml",
+    "README.md",
+    "README.ru.md",
+    "LICENSE-MIT",
+    "LICENSE-APACHE",
+]
+
+[dependencies]
+egui = { version = "0.37", default-features = false }
+
+[dev-dependencies]
+egui = { version = "0.37", default-features = false, features = [
+    "default_fonts",
+] }
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+# График и статистика используют f32; потеря точности для больших размеров истории допустима.
+cast_precision_loss = "allow"
