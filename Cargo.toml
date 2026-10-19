@@ -1,6 +1,6 @@
 [package]
 name = "egui-frame-meter"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 authors = ["hexqnt <hexqntlab@gmail.com>"]
 description = "A compact frame-time graph widget for egui"
