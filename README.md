@@ -6,7 +6,7 @@
 [![docs.rs](https://docs.rs/egui-frame-meter/badge.svg)](https://docs.rs/egui-frame-meter)
 [![CI](https://github.com/hexqnt/egui-frame-meter/actions/workflows/ci.yml/badge.svg)](https://github.com/hexqnt/egui-frame-meter/actions/workflows/ci.yml)
 
-![poster](https://raw.githubusercontent.com/hexqnt/egui-frame-meter/main/poster/poster.png)
+[![poster](https://raw.githubusercontent.com/hexqnt/egui-frame-meter/main/poster/poster.png)]
 
 A compact frame-time graph for egui 0.37 with a live millisecond readout and an automatically scaled history of the last 240 frames by default. Samples are stored in a fixed buffer without heap allocations.
 

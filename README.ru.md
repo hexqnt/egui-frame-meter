@@ -6,7 +6,7 @@
 [![docs.rs](https://docs.rs/egui-frame-meter/badge.svg)](https://docs.rs/egui-frame-meter)
 [![CI](https://github.com/hexqnt/egui-frame-meter/actions/workflows/ci.yml/badge.svg)](https://github.com/hexqnt/egui-frame-meter/actions/workflows/ci.yml)
 
-![poster](https://raw.githubusercontent.com/hexqnt/egui-frame-meter/main/poster/poster.png)
+[![poster](https://raw.githubusercontent.com/hexqnt/egui-frame-meter/main/poster/poster.png)]
 
 Компактный график времени кадра для egui 0.37: текущее значение в миллисекундах, автоматический масштаб и история последних 240 кадров по умолчанию. Замеры хранятся в фиксированном буфере без heap-аллокаций.
 
