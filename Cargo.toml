@@ -1,6 +1,6 @@
 [package]
 name = "egui-frame-meter"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2024"
 authors = ["hexqnt <hexqntlab@gmail.com>"]
 description = "A compact frame-time graph widget for egui"
@@ -19,10 +19,10 @@ include = [
 ]
 
 [dependencies]
-egui = { version = "0.37", default-features = false }
+egui = { version = "0.38", default-features = false }
 
 [dev-dependencies]
-egui = { version = "0.37", default-features = false, features = [
+egui = { version = "0.38", default-features = false, features = [
     "default_fonts",
 ] }
 
